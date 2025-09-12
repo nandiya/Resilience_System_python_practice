@@ -1,0 +1,17 @@
+source_id,target_id,target_name
+G0082,S0607,KillDisk
+G0035,S0093,Backdoor.Oldrea
+G0037,S0372,LockerGoga
+G0037,S0446,Ryuk
+G0046,S0496,REvil
+G0115,S0496,REvil
+G0032,S0366,WannaCry
+G0034,S0606,Bad Rabbit
+G0034,S0089,BlackEnergy
+G0034,S0604,Industroyer
+G0034,S1072,Industroyer2
+G0034,S0607,KillDisk
+G0034,S0368,NotPetya
+G0034,S1010,VPNFilter
+G0088,S1009,Triton
+G0102,S0446,Ryuk
