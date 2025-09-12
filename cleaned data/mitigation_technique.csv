@@ -1,0 +1,332 @@
+source_id,target_id,source_name
+M0801,T0800,Access Management
+M0801,T0858,Access Management
+M0801,T0812,Access Management
+M0801,T0868,Access Management
+M0801,T0816,Access Management
+M0801,T0871,Access Management
+M0801,T0891,Access Management
+M0801,T0838,Access Management
+M0801,T0839,Access Management
+M0801,T0861,Access Management
+M0801,T0843,Access Management
+M0801,T0845,Access Management
+M0801,T0886,Access Management
+M0801,T0857,Access Management
+M0801,T0859,Access Management
+M0936,T0822,Account Use Policies
+M0936,T0859,Account Use Policies
+M0915,T0859,Active Directory Configuration
+M0949,T0865,Antivirus/Antimalware
+M0949,T0864,Antivirus/Antimalware
+M0949,T0863,Antivirus/Antimalware
+M0913,T0859,Application Developer Guidance
+M0948,T0817,Application Isolation and Sandboxing
+M0948,T0819,Application Isolation and Sandboxing
+M0948,T0820,Application Isolation and Sandboxing
+M0948,T0890,Application Isolation and Sandboxing
+M0948,T0866,Application Isolation and Sandboxing
+M0948,T0853,Application Isolation and Sandboxing
+M0947,T0830,Audit
+M0947,T0811,Audit
+M0947,T0874,Audit
+M0947,T0821,Audit
+M0947,T0836,Audit
+M0947,T0889,Audit
+M0947,T0839,Audit
+M0947,T0843,Audit
+M0947,T0873,Audit
+M0947,T0851,Audit
+M0947,T0862,Audit
+M0947,T0857,Audit
+M0947,T0864,Audit
+M0947,T0859,Audit
+M0800,T0800,Authorization Enforcement
+M0800,T0858,Authorization Enforcement
+M0800,T0868,Authorization Enforcement
+M0800,T0816,Authorization Enforcement
+M0800,T0871,Authorization Enforcement
+M0800,T0838,Authorization Enforcement
+M0800,T0821,Authorization Enforcement
+M0800,T0836,Authorization Enforcement
+M0800,T0889,Authorization Enforcement
+M0800,T0861,Authorization Enforcement
+M0800,T0843,Authorization Enforcement
+M0800,T0845,Authorization Enforcement
+M0800,T0886,Authorization Enforcement
+M0946,T0839,Boot Integrity
+M0946,T0857,Boot Integrity
+M0945,T0849,Code Signing
+M0945,T0821,Code Signing
+M0945,T0889,Code Signing
+M0945,T0839,Code Signing
+M0945,T0843,Code Signing
+M0945,T0873,Code Signing
+M0945,T0851,Code Signing
+M0945,T0862,Code Signing
+M0945,T0857,Code Signing
+M0945,T0863,Code Signing
+M0802,T0800,Communication Authenticity
+M0802,T0830,Communication Authenticity
+M0802,T0858,Communication Authenticity
+M0802,T0868,Communication Authenticity
+M0802,T0816,Communication Authenticity
+M0802,T0831,Communication Authenticity
+M0802,T0832,Communication Authenticity
+M0802,T0839,Communication Authenticity
+M0802,T0861,Communication Authenticity
+M0802,T0843,Communication Authenticity
+M0802,T0845,Communication Authenticity
+M0802,T0848,Communication Authenticity
+M0802,T0856,Communication Authenticity
+M0802,T0857,Communication Authenticity
+M0802,T0855,Communication Authenticity
+M0802,T0860,Communication Authenticity
+M0953,T0892,Data Backup
+M0953,T0809,Data Backup
+M0953,T0813,Data Backup
+M0953,T0815,Data Backup
+M0953,T0826,Data Backup
+M0953,T0827,Data Backup
+M0953,T0828,Data Backup
+M0953,T0829,Data Backup
+M0953,T0831,Data Backup
+M0953,T0832,Data Backup
+M0803,T0893,Data Loss Prevention
+M0803,T0882,Data Loss Prevention
+M0942,T0830,Disable or Remove Feature or Program
+M0942,T0807,Disable or Remove Feature or Program
+M0942,T0885,Disable or Remove Feature or Program
+M0942,T0816,Disable or Remove Feature or Program
+M0942,T0866,Disable or Remove Feature or Program
+M0942,T0822,Disable or Remove Feature or Program
+M0942,T0847,Disable or Remove Feature or Program
+M0942,T0853,Disable or Remove Feature or Program
+M0808,T0839,Encrypt Network Traffic
+M0808,T0842,Encrypt Network Traffic
+M0808,T0857,Encrypt Network Traffic
+M0808,T0860,Encrypt Network Traffic
+M0808,T0887,Encrypt Network Traffic
+M0941,T0811,Encrypt Sensitive Information
+M0941,T0893,Encrypt Sensitive Information
+M0941,T0839,Encrypt Sensitive Information
+M0941,T0873,Encrypt Sensitive Information
+M0941,T0857,Encrypt Sensitive Information
+M0941,T0882,Encrypt Sensitive Information
+M0941,T0864,Encrypt Sensitive Information
+M0938,T0807,Execution Prevention
+M0938,T0871,Execution Prevention
+M0938,T0849,Execution Prevention
+M0938,T0834,Execution Prevention
+M0938,T0853,Execution Prevention
+M0938,T0894,Execution Prevention
+M0938,T0863,Execution Prevention
+M0950,T0817,Exploit Protection
+M0950,T0819,Exploit Protection
+M0950,T0820,Exploit Protection
+M0950,T0890,Exploit Protection
+M0950,T0866,Exploit Protection
+M0937,T0800,Filter Network Traffic
+M0937,T0806,Filter Network Traffic
+M0937,T0884,Filter Network Traffic
+M0937,T0868,Filter Network Traffic
+M0937,T0816,Filter Network Traffic
+M0937,T0839,Filter Network Traffic
+M0937,T0861,Filter Network Traffic
+M0937,T0843,Filter Network Traffic
+M0937,T0845,Filter Network Traffic
+M0937,T0886,Filter Network Traffic
+M0937,T0848,Filter Network Traffic
+M0937,T0856,Filter Network Traffic
+M0937,T0857,Filter Network Traffic
+M0937,T0855,Filter Network Traffic
+M0937,T0859,Filter Network Traffic
+M0804,T0800,Human User Authentication
+M0804,T0858,Human User Authentication
+M0804,T0885,Human User Authentication
+M0804,T0868,Human User Authentication
+M0804,T0816,Human User Authentication
+M0804,T0871,Human User Authentication
+M0804,T0838,Human User Authentication
+M0804,T0821,Human User Authentication
+M0804,T0836,Human User Authentication
+M0804,T0889,Human User Authentication
+M0804,T0839,Human User Authentication
+M0804,T0861,Human User Authentication
+M0804,T0843,Human User Authentication
+M0804,T0845,Human User Authentication
+M0804,T0886,Human User Authentication
+M0804,T0857,Human User Authentication
+M0935,T0822,Limit Access to Resource Over Network
+M0934,T0847,Limit Hardware Installation
+M0805,T0879,Mechanical Protection Layers
+M0805,T0880,Mechanical Protection Layers
+M0806,T0860,Minimize Wireless Signal Propagation
+M0806,T0887,Minimize Wireless Signal Propagation
+M0816,T0823,Mitigation Limited or Not Effective
+M0816,T0877,Mitigation Limited or Not Effective
+M0816,T0835,Mitigation Limited or Not Effective
+M0816,T0801,Mitigation Limited or Not Effective
+M0816,T0840,Mitigation Limited or Not Effective
+M0816,T0852,Mitigation Limited or Not Effective
+M0932,T0822,Multi-factor Authentication
+M0932,T0842,Multi-factor Authentication
+M0932,T0859,Multi-factor Authentication
+M0807,T0800,Network Allowlists
+M0807,T0878,Network Allowlists
+M0807,T0802,Network Allowlists
+M0807,T0803,Network Allowlists
+M0807,T0804,Network Allowlists
+M0807,T0805,Network Allowlists
+M0807,T0806,Network Allowlists
+M0807,T0858,Network Allowlists
+M0807,T0884,Network Allowlists
+M0807,T0879,Network Allowlists
+M0807,T0868,Network Allowlists
+M0807,T0816,Network Allowlists
+M0807,T0838,Network Allowlists
+M0807,T0839,Network Allowlists
+M0807,T0861,Network Allowlists
+M0807,T0843,Network Allowlists
+M0807,T0845,Network Allowlists
+M0807,T0886,Network Allowlists
+M0807,T0848,Network Allowlists
+M0807,T0856,Network Allowlists
+M0807,T0869,Network Allowlists
+M0807,T0857,Network Allowlists
+M0807,T0855,Network Allowlists
+M0931,T0830,Network Intrusion Prevention
+M0931,T0885,Network Intrusion Prevention
+M0931,T0884,Network Intrusion Prevention
+M0931,T0867,Network Intrusion Prevention
+M0931,T0865,Network Intrusion Prevention
+M0931,T0869,Network Intrusion Prevention
+M0931,T0863,Network Intrusion Prevention
+M0930,T0800,Network Segmentation
+M0930,T0830,Network Segmentation
+M0930,T0878,Network Segmentation
+M0930,T0802,Network Segmentation
+M0930,T0805,Network Segmentation
+M0930,T0806,Network Segmentation
+M0930,T0858,Network Segmentation
+M0930,T0885,Network Segmentation
+M0930,T0868,Network Segmentation
+M0930,T0816,Network Segmentation
+M0930,T0819,Network Segmentation
+M0930,T0866,Network Segmentation
+M0930,T0822,Network Segmentation
+M0930,T0883,Network Segmentation
+M0930,T0838,Network Segmentation
+M0930,T0839,Network Segmentation
+M0930,T0842,Network Segmentation
+M0930,T0861,Network Segmentation
+M0930,T0843,Network Segmentation
+M0930,T0845,Network Segmentation
+M0930,T0886,Network Segmentation
+M0930,T0848,Network Segmentation
+M0930,T0881,Network Segmentation
+M0930,T0856,Network Segmentation
+M0930,T0869,Network Segmentation
+M0930,T0857,Network Segmentation
+M0930,T0864,Network Segmentation
+M0930,T0855,Network Segmentation
+M0928,T0895,Operating System Configuration
+M0928,T0847,Operating System Configuration
+M0809,T0882,Operational Information Confidentiality
+M0810,T0830,Out-of-Band Communications Channel
+M0810,T0878,Out-of-Band Communications Channel
+M0810,T0803,Out-of-Band Communications Channel
+M0810,T0804,Out-of-Band Communications Channel
+M0810,T0805,Out-of-Band Communications Channel
+M0810,T0813,Out-of-Band Communications Channel
+M0810,T0815,Out-of-Band Communications Channel
+M0810,T0826,Out-of-Band Communications Channel
+M0810,T0827,Out-of-Band Communications Channel
+M0810,T0829,Out-of-Band Communications Channel
+M0810,T0831,Out-of-Band Communications Channel
+M0810,T0832,Out-of-Band Communications Channel
+M0927,T0892,Password Policies
+M0927,T0812,Password Policies
+M0927,T0822,Password Policies
+M0927,T0886,Password Policies
+M0927,T0859,Password Policies
+M0926,T0809,Privileged Account Management
+M0926,T0811,Privileged Account Management
+M0926,T0819,Privileged Account Management
+M0926,T0866,Privileged Account Management
+M0926,T0842,Privileged Account Management
+M0926,T0859,Privileged Account Management
+M0811,T0892,Redundancy of Service
+M0811,T0813,Redundancy of Service
+M0811,T0815,Redundancy of Service
+M0811,T0826,Redundancy of Service
+M0811,T0827,Redundancy of Service
+M0811,T0829,Redundancy of Service
+M0922,T0809,Restrict File and Directory Permissions
+M0922,T0811,Restrict File and Directory Permissions
+M0922,T0893,Restrict File and Directory Permissions
+M0922,T0872,Restrict File and Directory Permissions
+M0922,T0849,Restrict File and Directory Permissions
+M0922,T0873,Restrict File and Directory Permissions
+M0922,T0881,Restrict File and Directory Permissions
+M0922,T0882,Restrict File and Directory Permissions
+M0944,T0874,Restrict Library Loading
+M0924,T0881,Restrict Registry Permissions
+M0921,T0817,Restrict Web-Based Content
+M0921,T0865,Restrict Web-Based Content
+M0921,T0863,Restrict Web-Based Content
+M0920,T0884,SSL/TLS Inspection
+M0812,T0879,Safety Instrumented Systems
+M0812,T0880,Safety Instrumented Systems
+M0813,T0800,Software Process and Device Authentication
+M0813,T0830,Software Process and Device Authentication
+M0813,T0806,Software Process and Device Authentication
+M0813,T0858,Software Process and Device Authentication
+M0813,T0868,Software Process and Device Authentication
+M0813,T0816,Software Process and Device Authentication
+M0813,T0838,Software Process and Device Authentication
+M0813,T0839,Software Process and Device Authentication
+M0813,T0861,Software Process and Device Authentication
+M0813,T0843,Software Process and Device Authentication
+M0813,T0845,Software Process and Device Authentication
+M0813,T0886,Software Process and Device Authentication
+M0813,T0848,Software Process and Device Authentication
+M0813,T0856,Software Process and Device Authentication
+M0813,T0857,Software Process and Device Authentication
+M0813,T0855,Software Process and Device Authentication
+M0813,T0860,Software Process and Device Authentication
+M0814,T0830,Static Network Configuration
+M0814,T0878,Static Network Configuration
+M0814,T0803,Static Network Configuration
+M0814,T0804,Static Network Configuration
+M0814,T0842,Static Network Configuration
+M0814,T0846,Static Network Configuration
+M0814,T0888,Static Network Configuration
+M0817,T0862,Supply Chain Management
+M0919,T0820,Threat Intelligence Program
+M0919,T0890,Threat Intelligence Program
+M0919,T0866,Threat Intelligence Program
+M0951,T0817,Update Software
+M0951,T0819,Update Software
+M0951,T0820,Update Software
+M0951,T0890,Update Software
+M0951,T0866,Update Software
+M0951,T0862,Update Software
+M0951,T0857,Update Software
+M0951,T0864,Update Software
+M0918,T0811,User Account Management
+M0918,T0822,User Account Management
+M0918,T0838,User Account Management
+M0918,T0886,User Account Management
+M0918,T0881,User Account Management
+M0918,T0859,User Account Management
+M0917,T0811,User Training
+M0917,T0893,User Training
+M0917,T0865,User Training
+M0917,T0863,User Training
+M0818,T0836,Validate Program Inputs
+M0818,T0855,Validate Program Inputs
+M0916,T0819,Vulnerability Scanning
+M0916,T0866,Vulnerability Scanning
+M0916,T0862,Vulnerability Scanning
+M0815,T0814,Watchdog Timers

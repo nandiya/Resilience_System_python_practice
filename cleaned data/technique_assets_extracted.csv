@@ -1,0 +1,525 @@
+source_id,source_name,target_id,target_name
+T0800,Activate Firmware Update Mode,A0009,Data Gateway
+T0800,Activate Firmware Update Mode,A0013,Field I/O
+T0800,Activate Firmware Update Mode,A0002,Human-Machine Interface (HMI)
+T0800,Activate Firmware Update Mode,A0005,Intelligent Electronic Device (IED)
+T0800,Activate Firmware Update Mode,A0003,Programmable Logic Controller (PLC)
+T0800,Activate Firmware Update Mode,A0004,Remote Terminal Unit (RTU)
+T0800,Activate Firmware Update Mode,A0010,Safety Controller
+T0830,Adversary-in-the-Middle,A0008,Application Server
+T0830,Adversary-in-the-Middle,A0007,Control Server
+T0830,Adversary-in-the-Middle,A0009,Data Gateway
+T0830,Adversary-in-the-Middle,A0006,Data Historian
+T0830,Adversary-in-the-Middle,A0013,Field I/O
+T0830,Adversary-in-the-Middle,A0002,Human-Machine Interface (HMI)
+T0830,Adversary-in-the-Middle,A0005,Intelligent Electronic Device (IED)
+T0830,Adversary-in-the-Middle,A0012,Jump Host
+T0830,Adversary-in-the-Middle,A0003,Programmable Logic Controller (PLC)
+T0830,Adversary-in-the-Middle,A0004,Remote Terminal Unit (RTU)
+T0830,Adversary-in-the-Middle,A0014,Routers
+T0830,Adversary-in-the-Middle,A0010,Safety Controller
+T0830,Adversary-in-the-Middle,A0011,Virtual Private Network (VPN) Server
+T0830,Adversary-in-the-Middle,A0001,Workstation
+T0878,Alarm Suppression,A0007,Control Server
+T0878,Alarm Suppression,A0009,Data Gateway
+T0878,Alarm Suppression,A0006,Data Historian
+T0878,Alarm Suppression,A0002,Human-Machine Interface (HMI)
+T0878,Alarm Suppression,A0005,Intelligent Electronic Device (IED)
+T0878,Alarm Suppression,A0003,Programmable Logic Controller (PLC)
+T0878,Alarm Suppression,A0004,Remote Terminal Unit (RTU)
+T0878,Alarm Suppression,A0010,Safety Controller
+T0802,Automated Collection,A0007,Control Server
+T0802,Automated Collection,A0006,Data Historian
+T0802,Automated Collection,A0003,Programmable Logic Controller (PLC)
+T0895,Autorun Image,A0008,Application Server
+T0895,Autorun Image,A0007,Control Server
+T0895,Autorun Image,A0006,Data Historian
+T0895,Autorun Image,A0002,Human-Machine Interface (HMI)
+T0895,Autorun Image,A0012,Jump Host
+T0895,Autorun Image,A0001,Workstation
+T0803,Block Command Message,A0007,Control Server
+T0803,Block Command Message,A0013,Field I/O
+T0803,Block Command Message,A0002,Human-Machine Interface (HMI)
+T0803,Block Command Message,A0005,Intelligent Electronic Device (IED)
+T0803,Block Command Message,A0003,Programmable Logic Controller (PLC)
+T0803,Block Command Message,A0004,Remote Terminal Unit (RTU)
+T0803,Block Command Message,A0010,Safety Controller
+T0804,Block Reporting Message,A0007,Control Server
+T0804,Block Reporting Message,A0009,Data Gateway
+T0804,Block Reporting Message,A0013,Field I/O
+T0804,Block Reporting Message,A0002,Human-Machine Interface (HMI)
+T0804,Block Reporting Message,A0005,Intelligent Electronic Device (IED)
+T0804,Block Reporting Message,A0003,Programmable Logic Controller (PLC)
+T0804,Block Reporting Message,A0004,Remote Terminal Unit (RTU)
+T0804,Block Reporting Message,A0010,Safety Controller
+T0805,Block Serial COM,A0007,Control Server
+T0805,Block Serial COM,A0009,Data Gateway
+T0805,Block Serial COM,A0013,Field I/O
+T0805,Block Serial COM,A0002,Human-Machine Interface (HMI)
+T0805,Block Serial COM,A0005,Intelligent Electronic Device (IED)
+T0805,Block Serial COM,A0012,Jump Host
+T0805,Block Serial COM,A0003,Programmable Logic Controller (PLC)
+T0805,Block Serial COM,A0004,Remote Terminal Unit (RTU)
+T0805,Block Serial COM,A0010,Safety Controller
+T0805,Block Serial COM,A0011,Virtual Private Network (VPN) Server
+T0805,Block Serial COM,A0001,Workstation
+T0806,Brute Force I/O,A0007,Control Server
+T0806,Brute Force I/O,A0002,Human-Machine Interface (HMI)
+T0806,Brute Force I/O,A0005,Intelligent Electronic Device (IED)
+T0806,Brute Force I/O,A0003,Programmable Logic Controller (PLC)
+T0806,Brute Force I/O,A0004,Remote Terminal Unit (RTU)
+T0806,Brute Force I/O,A0010,Safety Controller
+T0892,Change Credential,A0008,Application Server
+T0892,Change Credential,A0007,Control Server
+T0892,Change Credential,A0009,Data Gateway
+T0892,Change Credential,A0006,Data Historian
+T0892,Change Credential,A0002,Human-Machine Interface (HMI)
+T0892,Change Credential,A0005,Intelligent Electronic Device (IED)
+T0892,Change Credential,A0012,Jump Host
+T0892,Change Credential,A0003,Programmable Logic Controller (PLC)
+T0892,Change Credential,A0004,Remote Terminal Unit (RTU)
+T0892,Change Credential,A0014,Routers
+T0892,Change Credential,A0010,Safety Controller
+T0892,Change Credential,A0011,Virtual Private Network (VPN) Server
+T0892,Change Credential,A0001,Workstation
+T0858,Change Operating Mode,A0003,Programmable Logic Controller (PLC)
+T0858,Change Operating Mode,A0010,Safety Controller
+T0807,Command-Line Interface,A0008,Application Server
+T0807,Command-Line Interface,A0007,Control Server
+T0807,Command-Line Interface,A0009,Data Gateway
+T0807,Command-Line Interface,A0006,Data Historian
+T0807,Command-Line Interface,A0002,Human-Machine Interface (HMI)
+T0807,Command-Line Interface,A0012,Jump Host
+T0807,Command-Line Interface,A0001,Workstation
+T0885,Commonly Used Port,A0008,Application Server
+T0885,Commonly Used Port,A0007,Control Server
+T0885,Commonly Used Port,A0009,Data Gateway
+T0885,Commonly Used Port,A0006,Data Historian
+T0885,Commonly Used Port,A0013,Field I/O
+T0885,Commonly Used Port,A0002,Human-Machine Interface (HMI)
+T0885,Commonly Used Port,A0005,Intelligent Electronic Device (IED)
+T0885,Commonly Used Port,A0012,Jump Host
+T0885,Commonly Used Port,A0003,Programmable Logic Controller (PLC)
+T0885,Commonly Used Port,A0004,Remote Terminal Unit (RTU)
+T0885,Commonly Used Port,A0014,Routers
+T0885,Commonly Used Port,A0010,Safety Controller
+T0885,Commonly Used Port,A0011,Virtual Private Network (VPN) Server
+T0885,Commonly Used Port,A0001,Workstation
+T0884,Connection Proxy,A0008,Application Server
+T0884,Connection Proxy,A0007,Control Server
+T0884,Connection Proxy,A0009,Data Gateway
+T0884,Connection Proxy,A0006,Data Historian
+T0884,Connection Proxy,A0013,Field I/O
+T0884,Connection Proxy,A0002,Human-Machine Interface (HMI)
+T0884,Connection Proxy,A0005,Intelligent Electronic Device (IED)
+T0884,Connection Proxy,A0012,Jump Host
+T0884,Connection Proxy,A0003,Programmable Logic Controller (PLC)
+T0884,Connection Proxy,A0004,Remote Terminal Unit (RTU)
+T0884,Connection Proxy,A0014,Routers
+T0884,Connection Proxy,A0010,Safety Controller
+T0884,Connection Proxy,A0011,Virtual Private Network (VPN) Server
+T0884,Connection Proxy,A0001,Workstation
+T0809,Data Destruction,A0008,Application Server
+T0809,Data Destruction,A0007,Control Server
+T0809,Data Destruction,A0009,Data Gateway
+T0809,Data Destruction,A0006,Data Historian
+T0809,Data Destruction,A0013,Field I/O
+T0809,Data Destruction,A0002,Human-Machine Interface (HMI)
+T0809,Data Destruction,A0005,Intelligent Electronic Device (IED)
+T0809,Data Destruction,A0012,Jump Host
+T0809,Data Destruction,A0003,Programmable Logic Controller (PLC)
+T0809,Data Destruction,A0004,Remote Terminal Unit (RTU)
+T0809,Data Destruction,A0014,Routers
+T0809,Data Destruction,A0010,Safety Controller
+T0809,Data Destruction,A0011,Virtual Private Network (VPN) Server
+T0809,Data Destruction,A0001,Workstation
+T0811,Data from Information Repositories,A0007,Control Server
+T0811,Data from Information Repositories,A0006,Data Historian
+T0893,Data from Local System,A0008,Application Server
+T0893,Data from Local System,A0007,Control Server
+T0893,Data from Local System,A0006,Data Historian
+T0893,Data from Local System,A0002,Human-Machine Interface (HMI)
+T0893,Data from Local System,A0012,Jump Host
+T0893,Data from Local System,A0001,Workstation
+T0812,Default Credentials,A0008,Application Server
+T0812,Default Credentials,A0007,Control Server
+T0812,Default Credentials,A0009,Data Gateway
+T0812,Default Credentials,A0006,Data Historian
+T0812,Default Credentials,A0013,Field I/O
+T0812,Default Credentials,A0002,Human-Machine Interface (HMI)
+T0812,Default Credentials,A0005,Intelligent Electronic Device (IED)
+T0812,Default Credentials,A0012,Jump Host
+T0812,Default Credentials,A0003,Programmable Logic Controller (PLC)
+T0812,Default Credentials,A0004,Remote Terminal Unit (RTU)
+T0812,Default Credentials,A0014,Routers
+T0812,Default Credentials,A0010,Safety Controller
+T0812,Default Credentials,A0011,Virtual Private Network (VPN) Server
+T0812,Default Credentials,A0001,Workstation
+T0814,Denial of Service,A0007,Control Server
+T0814,Denial of Service,A0009,Data Gateway
+T0814,Denial of Service,A0006,Data Historian
+T0814,Denial of Service,A0013,Field I/O
+T0814,Denial of Service,A0002,Human-Machine Interface (HMI)
+T0814,Denial of Service,A0005,Intelligent Electronic Device (IED)
+T0814,Denial of Service,A0012,Jump Host
+T0814,Denial of Service,A0003,Programmable Logic Controller (PLC)
+T0814,Denial of Service,A0004,Remote Terminal Unit (RTU)
+T0814,Denial of Service,A0010,Safety Controller
+T0868,Detect Operating Mode,A0003,Programmable Logic Controller (PLC)
+T0868,Detect Operating Mode,A0010,Safety Controller
+T0816,Device Restart/Shutdown,A0008,Application Server
+T0816,Device Restart/Shutdown,A0007,Control Server
+T0816,Device Restart/Shutdown,A0009,Data Gateway
+T0816,Device Restart/Shutdown,A0006,Data Historian
+T0816,Device Restart/Shutdown,A0013,Field I/O
+T0816,Device Restart/Shutdown,A0002,Human-Machine Interface (HMI)
+T0816,Device Restart/Shutdown,A0005,Intelligent Electronic Device (IED)
+T0816,Device Restart/Shutdown,A0012,Jump Host
+T0816,Device Restart/Shutdown,A0003,Programmable Logic Controller (PLC)
+T0816,Device Restart/Shutdown,A0004,Remote Terminal Unit (RTU)
+T0816,Device Restart/Shutdown,A0014,Routers
+T0816,Device Restart/Shutdown,A0010,Safety Controller
+T0816,Device Restart/Shutdown,A0011,Virtual Private Network (VPN) Server
+T0816,Device Restart/Shutdown,A0001,Workstation
+T0817,Drive-by Compromise,A0001,Workstation
+T0871,Execution through API,A0009,Data Gateway
+T0871,Execution through API,A0013,Field I/O
+T0871,Execution through API,A0002,Human-Machine Interface (HMI)
+T0871,Execution through API,A0005,Intelligent Electronic Device (IED)
+T0871,Execution through API,A0003,Programmable Logic Controller (PLC)
+T0871,Execution through API,A0004,Remote Terminal Unit (RTU)
+T0871,Execution through API,A0010,Safety Controller
+T0871,Execution through API,A0001,Workstation
+T0819,Exploit Public-Facing Application,A0008,Application Server
+T0819,Exploit Public-Facing Application,A0011,Virtual Private Network (VPN) Server
+T0819,Exploit Public-Facing Application,A0001,Workstation
+T0820,Exploitation for Evasion,A0008,Application Server
+T0820,Exploitation for Evasion,A0007,Control Server
+T0820,Exploitation for Evasion,A0009,Data Gateway
+T0820,Exploitation for Evasion,A0006,Data Historian
+T0820,Exploitation for Evasion,A0002,Human-Machine Interface (HMI)
+T0820,Exploitation for Evasion,A0005,Intelligent Electronic Device (IED)
+T0820,Exploitation for Evasion,A0012,Jump Host
+T0820,Exploitation for Evasion,A0003,Programmable Logic Controller (PLC)
+T0820,Exploitation for Evasion,A0014,Routers
+T0820,Exploitation for Evasion,A0010,Safety Controller
+T0820,Exploitation for Evasion,A0011,Virtual Private Network (VPN) Server
+T0820,Exploitation for Evasion,A0001,Workstation
+T0890,Exploitation for Privilege Escalation,A0008,Application Server
+T0890,Exploitation for Privilege Escalation,A0007,Control Server
+T0890,Exploitation for Privilege Escalation,A0009,Data Gateway
+T0890,Exploitation for Privilege Escalation,A0006,Data Historian
+T0890,Exploitation for Privilege Escalation,A0002,Human-Machine Interface (HMI)
+T0890,Exploitation for Privilege Escalation,A0005,Intelligent Electronic Device (IED)
+T0890,Exploitation for Privilege Escalation,A0012,Jump Host
+T0890,Exploitation for Privilege Escalation,A0003,Programmable Logic Controller (PLC)
+T0890,Exploitation for Privilege Escalation,A0014,Routers
+T0890,Exploitation for Privilege Escalation,A0010,Safety Controller
+T0890,Exploitation for Privilege Escalation,A0011,Virtual Private Network (VPN) Server
+T0890,Exploitation for Privilege Escalation,A0001,Workstation
+T0866,Exploitation of Remote Services,A0008,Application Server
+T0866,Exploitation of Remote Services,A0007,Control Server
+T0866,Exploitation of Remote Services,A0009,Data Gateway
+T0866,Exploitation of Remote Services,A0006,Data Historian
+T0866,Exploitation of Remote Services,A0002,Human-Machine Interface (HMI)
+T0866,Exploitation of Remote Services,A0005,Intelligent Electronic Device (IED)
+T0866,Exploitation of Remote Services,A0012,Jump Host
+T0866,Exploitation of Remote Services,A0003,Programmable Logic Controller (PLC)
+T0866,Exploitation of Remote Services,A0004,Remote Terminal Unit (RTU)
+T0866,Exploitation of Remote Services,A0014,Routers
+T0866,Exploitation of Remote Services,A0010,Safety Controller
+T0866,Exploitation of Remote Services,A0011,Virtual Private Network (VPN) Server
+T0866,Exploitation of Remote Services,A0001,Workstation
+T0822,External Remote Services,A0008,Application Server
+T0822,External Remote Services,A0009,Data Gateway
+T0822,External Remote Services,A0006,Data Historian
+T0822,External Remote Services,A0012,Jump Host
+T0822,External Remote Services,A0014,Routers
+T0822,External Remote Services,A0011,Virtual Private Network (VPN) Server
+T0823,Graphical User Interface,A0008,Application Server
+T0823,Graphical User Interface,A0007,Control Server
+T0823,Graphical User Interface,A0009,Data Gateway
+T0823,Graphical User Interface,A0006,Data Historian
+T0823,Graphical User Interface,A0002,Human-Machine Interface (HMI)
+T0823,Graphical User Interface,A0012,Jump Host
+T0823,Graphical User Interface,A0001,Workstation
+T0891,Hardcoded Credentials,A0013,Field I/O
+T0874,Hooking,A0008,Application Server
+T0874,Hooking,A0007,Control Server
+T0874,Hooking,A0009,Data Gateway
+T0874,Hooking,A0006,Data Historian
+T0874,Hooking,A0002,Human-Machine Interface (HMI)
+T0874,Hooking,A0005,Intelligent Electronic Device (IED)
+T0874,Hooking,A0012,Jump Host
+T0874,Hooking,A0003,Programmable Logic Controller (PLC)
+T0874,Hooking,A0004,Remote Terminal Unit (RTU)
+T0874,Hooking,A0014,Routers
+T0874,Hooking,A0010,Safety Controller
+T0874,Hooking,A0011,Virtual Private Network (VPN) Server
+T0874,Hooking,A0001,Workstation
+T0877,I/O Image,A0003,Programmable Logic Controller (PLC)
+T0877,I/O Image,A0010,Safety Controller
+T0872,Indicator Removal on Host,A0008,Application Server
+T0872,Indicator Removal on Host,A0007,Control Server
+T0872,Indicator Removal on Host,A0009,Data Gateway
+T0872,Indicator Removal on Host,A0006,Data Historian
+T0872,Indicator Removal on Host,A0002,Human-Machine Interface (HMI)
+T0872,Indicator Removal on Host,A0005,Intelligent Electronic Device (IED)
+T0872,Indicator Removal on Host,A0012,Jump Host
+T0872,Indicator Removal on Host,A0003,Programmable Logic Controller (PLC)
+T0872,Indicator Removal on Host,A0004,Remote Terminal Unit (RTU)
+T0872,Indicator Removal on Host,A0010,Safety Controller
+T0872,Indicator Removal on Host,A0011,Virtual Private Network (VPN) Server
+T0872,Indicator Removal on Host,A0001,Workstation
+T0883,Internet Accessible Device,A0008,Application Server
+T0883,Internet Accessible Device,A0011,Virtual Private Network (VPN) Server
+T0883,Internet Accessible Device,A0001,Workstation
+T0867,Lateral Tool Transfer,A0008,Application Server
+T0867,Lateral Tool Transfer,A0007,Control Server
+T0867,Lateral Tool Transfer,A0013,Field I/O
+T0867,Lateral Tool Transfer,A0012,Jump Host
+T0867,Lateral Tool Transfer,A0011,Virtual Private Network (VPN) Server
+T0867,Lateral Tool Transfer,A0001,Workstation
+T0835,Manipulate I/O Image,A0003,Programmable Logic Controller (PLC)
+T0835,Manipulate I/O Image,A0010,Safety Controller
+T0849,Masquerading,A0008,Application Server
+T0849,Masquerading,A0007,Control Server
+T0849,Masquerading,A0009,Data Gateway
+T0849,Masquerading,A0006,Data Historian
+T0849,Masquerading,A0002,Human-Machine Interface (HMI)
+T0849,Masquerading,A0012,Jump Host
+T0849,Masquerading,A0001,Workstation
+T0838,Modify Alarm Settings,A0009,Data Gateway
+T0838,Modify Alarm Settings,A0002,Human-Machine Interface (HMI)
+T0838,Modify Alarm Settings,A0005,Intelligent Electronic Device (IED)
+T0838,Modify Alarm Settings,A0003,Programmable Logic Controller (PLC)
+T0838,Modify Alarm Settings,A0004,Remote Terminal Unit (RTU)
+T0838,Modify Alarm Settings,A0010,Safety Controller
+T0821,Modify Controller Tasking,A0003,Programmable Logic Controller (PLC)
+T0821,Modify Controller Tasking,A0010,Safety Controller
+T0836,Modify Parameter,A0005,Intelligent Electronic Device (IED)
+T0836,Modify Parameter,A0003,Programmable Logic Controller (PLC)
+T0836,Modify Parameter,A0004,Remote Terminal Unit (RTU)
+T0889,Modify Program,A0003,Programmable Logic Controller (PLC)
+T0889,Modify Program,A0010,Safety Controller
+T0839,Module Firmware,A0003,Programmable Logic Controller (PLC)
+T0839,Module Firmware,A0010,Safety Controller
+T0801,Monitor Process State,A0007,Control Server
+T0801,Monitor Process State,A0009,Data Gateway
+T0801,Monitor Process State,A0006,Data Historian
+T0801,Monitor Process State,A0013,Field I/O
+T0801,Monitor Process State,A0002,Human-Machine Interface (HMI)
+T0801,Monitor Process State,A0005,Intelligent Electronic Device (IED)
+T0801,Monitor Process State,A0003,Programmable Logic Controller (PLC)
+T0801,Monitor Process State,A0004,Remote Terminal Unit (RTU)
+T0801,Monitor Process State,A0010,Safety Controller
+T0834,Native API,A0008,Application Server
+T0834,Native API,A0007,Control Server
+T0834,Native API,A0009,Data Gateway
+T0834,Native API,A0006,Data Historian
+T0834,Native API,A0013,Field I/O
+T0834,Native API,A0002,Human-Machine Interface (HMI)
+T0834,Native API,A0005,Intelligent Electronic Device (IED)
+T0834,Native API,A0012,Jump Host
+T0834,Native API,A0003,Programmable Logic Controller (PLC)
+T0834,Native API,A0004,Remote Terminal Unit (RTU)
+T0834,Native API,A0010,Safety Controller
+T0834,Native API,A0011,Virtual Private Network (VPN) Server
+T0834,Native API,A0001,Workstation
+T0840,Network Connection Enumeration,A0008,Application Server
+T0840,Network Connection Enumeration,A0007,Control Server
+T0840,Network Connection Enumeration,A0009,Data Gateway
+T0840,Network Connection Enumeration,A0006,Data Historian
+T0840,Network Connection Enumeration,A0002,Human-Machine Interface (HMI)
+T0840,Network Connection Enumeration,A0005,Intelligent Electronic Device (IED)
+T0840,Network Connection Enumeration,A0012,Jump Host
+T0840,Network Connection Enumeration,A0003,Programmable Logic Controller (PLC)
+T0840,Network Connection Enumeration,A0004,Remote Terminal Unit (RTU)
+T0840,Network Connection Enumeration,A0010,Safety Controller
+T0840,Network Connection Enumeration,A0011,Virtual Private Network (VPN) Server
+T0840,Network Connection Enumeration,A0001,Workstation
+T0842,Network Sniffing,A0008,Application Server
+T0842,Network Sniffing,A0007,Control Server
+T0842,Network Sniffing,A0009,Data Gateway
+T0842,Network Sniffing,A0006,Data Historian
+T0842,Network Sniffing,A0002,Human-Machine Interface (HMI)
+T0842,Network Sniffing,A0005,Intelligent Electronic Device (IED)
+T0842,Network Sniffing,A0012,Jump Host
+T0842,Network Sniffing,A0003,Programmable Logic Controller (PLC)
+T0842,Network Sniffing,A0004,Remote Terminal Unit (RTU)
+T0842,Network Sniffing,A0010,Safety Controller
+T0842,Network Sniffing,A0011,Virtual Private Network (VPN) Server
+T0842,Network Sniffing,A0001,Workstation
+T0861,Point & Tag Identification,A0007,Control Server
+T0861,Point & Tag Identification,A0009,Data Gateway
+T0861,Point & Tag Identification,A0006,Data Historian
+T0861,Point & Tag Identification,A0002,Human-Machine Interface (HMI)
+T0861,Point & Tag Identification,A0005,Intelligent Electronic Device (IED)
+T0861,Point & Tag Identification,A0003,Programmable Logic Controller (PLC)
+T0861,Point & Tag Identification,A0004,Remote Terminal Unit (RTU)
+T0861,Point & Tag Identification,A0010,Safety Controller
+T0843,Program Download,A0003,Programmable Logic Controller (PLC)
+T0843,Program Download,A0010,Safety Controller
+T0845,Program Upload,A0003,Programmable Logic Controller (PLC)
+T0845,Program Upload,A0010,Safety Controller
+T0873,Project File Infection,A0001,Workstation
+T0886,Remote Services,A0008,Application Server
+T0886,Remote Services,A0007,Control Server
+T0886,Remote Services,A0009,Data Gateway
+T0886,Remote Services,A0006,Data Historian
+T0886,Remote Services,A0002,Human-Machine Interface (HMI)
+T0886,Remote Services,A0012,Jump Host
+T0886,Remote Services,A0011,Virtual Private Network (VPN) Server
+T0846,Remote System Discovery,A0008,Application Server
+T0846,Remote System Discovery,A0007,Control Server
+T0846,Remote System Discovery,A0009,Data Gateway
+T0846,Remote System Discovery,A0006,Data Historian
+T0846,Remote System Discovery,A0002,Human-Machine Interface (HMI)
+T0846,Remote System Discovery,A0005,Intelligent Electronic Device (IED)
+T0846,Remote System Discovery,A0012,Jump Host
+T0846,Remote System Discovery,A0003,Programmable Logic Controller (PLC)
+T0846,Remote System Discovery,A0004,Remote Terminal Unit (RTU)
+T0846,Remote System Discovery,A0010,Safety Controller
+T0846,Remote System Discovery,A0011,Virtual Private Network (VPN) Server
+T0846,Remote System Discovery,A0001,Workstation
+T0888,Remote System Information Discovery,A0008,Application Server
+T0888,Remote System Information Discovery,A0007,Control Server
+T0888,Remote System Information Discovery,A0009,Data Gateway
+T0888,Remote System Information Discovery,A0006,Data Historian
+T0888,Remote System Information Discovery,A0013,Field I/O
+T0888,Remote System Information Discovery,A0002,Human-Machine Interface (HMI)
+T0888,Remote System Information Discovery,A0005,Intelligent Electronic Device (IED)
+T0888,Remote System Information Discovery,A0012,Jump Host
+T0888,Remote System Information Discovery,A0003,Programmable Logic Controller (PLC)
+T0888,Remote System Information Discovery,A0004,Remote Terminal Unit (RTU)
+T0888,Remote System Information Discovery,A0010,Safety Controller
+T0888,Remote System Information Discovery,A0011,Virtual Private Network (VPN) Server
+T0888,Remote System Information Discovery,A0001,Workstation
+T0847,Replication Through Removable Media,A0008,Application Server
+T0847,Replication Through Removable Media,A0007,Control Server
+T0847,Replication Through Removable Media,A0009,Data Gateway
+T0847,Replication Through Removable Media,A0006,Data Historian
+T0847,Replication Through Removable Media,A0013,Field I/O
+T0847,Replication Through Removable Media,A0002,Human-Machine Interface (HMI)
+T0847,Replication Through Removable Media,A0005,Intelligent Electronic Device (IED)
+T0847,Replication Through Removable Media,A0012,Jump Host
+T0847,Replication Through Removable Media,A0003,Programmable Logic Controller (PLC)
+T0847,Replication Through Removable Media,A0004,Remote Terminal Unit (RTU)
+T0847,Replication Through Removable Media,A0010,Safety Controller
+T0847,Replication Through Removable Media,A0011,Virtual Private Network (VPN) Server
+T0847,Replication Through Removable Media,A0001,Workstation
+T0848,Rogue Master,A0007,Control Server
+T0848,Rogue Master,A0009,Data Gateway
+T0848,Rogue Master,A0006,Data Historian
+T0848,Rogue Master,A0002,Human-Machine Interface (HMI)
+T0848,Rogue Master,A0005,Intelligent Electronic Device (IED)
+T0848,Rogue Master,A0003,Programmable Logic Controller (PLC)
+T0848,Rogue Master,A0004,Remote Terminal Unit (RTU)
+T0848,Rogue Master,A0010,Safety Controller
+T0851,Rootkit,A0008,Application Server
+T0851,Rootkit,A0007,Control Server
+T0851,Rootkit,A0009,Data Gateway
+T0851,Rootkit,A0006,Data Historian
+T0851,Rootkit,A0013,Field I/O
+T0851,Rootkit,A0002,Human-Machine Interface (HMI)
+T0851,Rootkit,A0005,Intelligent Electronic Device (IED)
+T0851,Rootkit,A0012,Jump Host
+T0851,Rootkit,A0003,Programmable Logic Controller (PLC)
+T0851,Rootkit,A0010,Safety Controller
+T0851,Rootkit,A0011,Virtual Private Network (VPN) Server
+T0851,Rootkit,A0001,Workstation
+T0852,Screen Capture,A0002,Human-Machine Interface (HMI)
+T0852,Screen Capture,A0012,Jump Host
+T0852,Screen Capture,A0001,Workstation
+T0853,Scripting,A0008,Application Server
+T0853,Scripting,A0007,Control Server
+T0853,Scripting,A0009,Data Gateway
+T0853,Scripting,A0006,Data Historian
+T0853,Scripting,A0002,Human-Machine Interface (HMI)
+T0853,Scripting,A0012,Jump Host
+T0853,Scripting,A0001,Workstation
+T0881,Service Stop,A0008,Application Server
+T0881,Service Stop,A0007,Control Server
+T0881,Service Stop,A0009,Data Gateway
+T0881,Service Stop,A0006,Data Historian
+T0881,Service Stop,A0002,Human-Machine Interface (HMI)
+T0881,Service Stop,A0005,Intelligent Electronic Device (IED)
+T0881,Service Stop,A0012,Jump Host
+T0881,Service Stop,A0004,Remote Terminal Unit (RTU)
+T0881,Service Stop,A0010,Safety Controller
+T0881,Service Stop,A0011,Virtual Private Network (VPN) Server
+T0881,Service Stop,A0001,Workstation
+T0865,Spearphishing Attachment,A0012,Jump Host
+T0865,Spearphishing Attachment,A0001,Workstation
+T0856,Spoof Reporting Message,A0007,Control Server
+T0856,Spoof Reporting Message,A0009,Data Gateway
+T0856,Spoof Reporting Message,A0002,Human-Machine Interface (HMI)
+T0856,Spoof Reporting Message,A0005,Intelligent Electronic Device (IED)
+T0856,Spoof Reporting Message,A0003,Programmable Logic Controller (PLC)
+T0856,Spoof Reporting Message,A0004,Remote Terminal Unit (RTU)
+T0856,Spoof Reporting Message,A0010,Safety Controller
+T0869,Standard Application Layer Protocol,A0008,Application Server
+T0869,Standard Application Layer Protocol,A0007,Control Server
+T0869,Standard Application Layer Protocol,A0009,Data Gateway
+T0869,Standard Application Layer Protocol,A0006,Data Historian
+T0869,Standard Application Layer Protocol,A0002,Human-Machine Interface (HMI)
+T0869,Standard Application Layer Protocol,A0005,Intelligent Electronic Device (IED)
+T0869,Standard Application Layer Protocol,A0012,Jump Host
+T0869,Standard Application Layer Protocol,A0003,Programmable Logic Controller (PLC)
+T0869,Standard Application Layer Protocol,A0004,Remote Terminal Unit (RTU)
+T0869,Standard Application Layer Protocol,A0010,Safety Controller
+T0869,Standard Application Layer Protocol,A0011,Virtual Private Network (VPN) Server
+T0869,Standard Application Layer Protocol,A0001,Workstation
+T0862,Supply Chain Compromise,A0008,Application Server
+T0862,Supply Chain Compromise,A0007,Control Server
+T0862,Supply Chain Compromise,A0009,Data Gateway
+T0862,Supply Chain Compromise,A0006,Data Historian
+T0862,Supply Chain Compromise,A0013,Field I/O
+T0862,Supply Chain Compromise,A0002,Human-Machine Interface (HMI)
+T0862,Supply Chain Compromise,A0005,Intelligent Electronic Device (IED)
+T0862,Supply Chain Compromise,A0012,Jump Host
+T0862,Supply Chain Compromise,A0003,Programmable Logic Controller (PLC)
+T0862,Supply Chain Compromise,A0004,Remote Terminal Unit (RTU)
+T0862,Supply Chain Compromise,A0010,Safety Controller
+T0862,Supply Chain Compromise,A0011,Virtual Private Network (VPN) Server
+T0862,Supply Chain Compromise,A0001,Workstation
+T0894,System Binary Proxy Execution,A0008,Application Server
+T0894,System Binary Proxy Execution,A0007,Control Server
+T0894,System Binary Proxy Execution,A0006,Data Historian
+T0894,System Binary Proxy Execution,A0002,Human-Machine Interface (HMI)
+T0894,System Binary Proxy Execution,A0012,Jump Host
+T0894,System Binary Proxy Execution,A0001,Workstation
+T0857,System Firmware,A0009,Data Gateway
+T0857,System Firmware,A0002,Human-Machine Interface (HMI)
+T0857,System Firmware,A0005,Intelligent Electronic Device (IED)
+T0857,System Firmware,A0003,Programmable Logic Controller (PLC)
+T0857,System Firmware,A0004,Remote Terminal Unit (RTU)
+T0857,System Firmware,A0010,Safety Controller
+T0857,System Firmware,A0011,Virtual Private Network (VPN) Server
+T0864,Transient Cyber Asset,A0001,Workstation
+T0855,Unauthorized Command Message,A0007,Control Server
+T0855,Unauthorized Command Message,A0002,Human-Machine Interface (HMI)
+T0855,Unauthorized Command Message,A0005,Intelligent Electronic Device (IED)
+T0855,Unauthorized Command Message,A0003,Programmable Logic Controller (PLC)
+T0855,Unauthorized Command Message,A0004,Remote Terminal Unit (RTU)
+T0855,Unauthorized Command Message,A0010,Safety Controller
+T0863,User Execution,A0002,Human-Machine Interface (HMI)
+T0863,User Execution,A0012,Jump Host
+T0863,User Execution,A0001,Workstation
+T0859,Valid Accounts,A0008,Application Server
+T0859,Valid Accounts,A0007,Control Server
+T0859,Valid Accounts,A0009,Data Gateway
+T0859,Valid Accounts,A0006,Data Historian
+T0859,Valid Accounts,A0013,Field I/O
+T0859,Valid Accounts,A0002,Human-Machine Interface (HMI)
+T0859,Valid Accounts,A0005,Intelligent Electronic Device (IED)
+T0859,Valid Accounts,A0012,Jump Host
+T0859,Valid Accounts,A0003,Programmable Logic Controller (PLC)
+T0859,Valid Accounts,A0004,Remote Terminal Unit (RTU)
+T0859,Valid Accounts,A0010,Safety Controller
+T0859,Valid Accounts,A0011,Virtual Private Network (VPN) Server
+T0859,Valid Accounts,A0001,Workstation
+T0860,Wireless Compromise,A0013,Field I/O
+T0860,Wireless Compromise,A0001,Workstation
+T0887,Wireless Sniffing,A0013,Field I/O
+T0887,Wireless Sniffing,A0001,Workstation
